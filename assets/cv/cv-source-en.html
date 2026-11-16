@@ -17,7 +17,7 @@
     font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
     color: var(--ink);
     font-size: 10pt;
-    line-height: 1.28;
+    line-height: 1.2;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -28,15 +28,14 @@
     width: 210mm;
     height: 297mm;
     margin: 0 auto;
-    padding: 12mm 15mm 11mm;
-    overflow: hidden;
+    padding: 12mm 15mm 15mm;
     position: relative;
   }
 
   .qr {
     position: absolute;
     right: 13mm;
-    bottom: 8mm;
+    bottom: 15.1mm;
     width: 14mm;
     text-align: center;
     text-decoration: none;
@@ -56,7 +55,9 @@
   .contact span + span::before { content: "·"; margin: 0 6pt; }
 
   /* ===== Sections ===== */
-  section { margin-top: 8.5pt; }
+  section { margin-top: 6pt; }
+  .availability { margin-top: 2pt; font-weight: 700; }
+  .skills li:nth-last-child(-n+3) { padding-right: 16mm; }
   h2 {
     font-size: 10.5pt;
     font-weight: 700;
@@ -64,11 +65,11 @@
     letter-spacing: .07em;
     padding-bottom: 2pt;
     border-bottom: 1pt solid var(--rule);
-    margin-bottom: 4pt;
+    margin-bottom: 3pt;
   }
   p { margin: 0; }
 
-  .entry + .entry { margin-top: 5pt; }
+  .entry + .entry { margin-top: 3pt; }
   .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
   .entry-title { font-weight: 700; }
   .entry-title .role { font-weight: 400; }
@@ -106,7 +107,8 @@
 
   <section>
     <h2>Profile</h2>
-    <p>Fifth-year engineering student at the Moroccan School of Engineering Sciences (EMSI) in Rabat, seeking a final-year internship (PFE) in cybersecurity.</p>
+    <p>Fifth-year engineering student at EMSI Rabat, combining application security, Python automation and cloud experience. From building an XSS detection framework to designing a hybrid WAF, I turn vulnerability analysis into practical tools for detection and protection. I aim to help secure your applications and infrastructure through my final-year internship.</p>
+    <p class="availability">Final-year cybersecurity internship (PFE) · 6 months · Available from 1 February 2027</p>
   </section>
 
   <section>
@@ -228,7 +230,7 @@
 
   <section>
     <h2>Technical Skills and Languages</h2>
-    <ul>
+    <ul class="skills">
       <li><span class="label">Application security:</span> web penetration testing, vulnerability assessment, OWASP, XSS detection (DAST)</li>
       <li><span class="label">Penetration testing:</span> Burp Suite, OWASP ZAP, Metasploit, sqlmap, Nmap, Nikto, Gobuster/ffuf, Hydra, John/Hashcat</li>
       <li><span class="label">Tooling and training:</span> XSStrike, DalFox, Playwright · TryHackMe, PortSwigger Web Security Academy (in progress)</li>

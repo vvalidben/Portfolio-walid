@@ -17,7 +17,7 @@
     font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
     color: var(--ink);
     font-size: 10pt;
-    line-height: 1.28;
+    line-height: 1.2;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -28,15 +28,14 @@
     width: 210mm;
     height: 297mm;
     margin: 0 auto;
-    padding: 12mm 15mm 11mm;
-    overflow: hidden;
+    padding: 12mm 15mm 15mm;
     position: relative;
   }
 
   .qr {
     position: absolute;
     right: 13mm;
-    bottom: 8mm;
+    bottom: 15.1mm;
     width: 14mm;
     text-align: center;
     text-decoration: none;
@@ -56,7 +55,9 @@
   .contact span + span::before { content: "·"; margin: 0 6pt; }
 
   /* ===== Sections ===== */
-  section { margin-top: 8.5pt; }
+  section { margin-top: 6pt; }
+  .availability { margin-top: 2pt; font-weight: 700; }
+  .skills li:nth-last-child(-n+3) { padding-right: 16mm; }
   h2 {
     font-size: 10.5pt;
     font-weight: 700;
@@ -64,11 +65,11 @@
     letter-spacing: .07em;
     padding-bottom: 2pt;
     border-bottom: 1pt solid var(--rule);
-    margin-bottom: 4pt;
+    margin-bottom: 3pt;
   }
   p { margin: 0; }
 
-  .entry + .entry { margin-top: 5pt; }
+  .entry + .entry { margin-top: 3pt; }
   .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
   .entry-title { font-weight: 700; }
   .entry-title .role { font-weight: 400; }
@@ -106,7 +107,8 @@
 
   <section>
     <h2>Profil</h2>
-    <p>Élève ingénieur en <span class="nowrap">5ᵉ année</span> à l'École Marocaine des Sciences de l'Ingénieur (EMSI) à Rabat, à la recherche d'un stage PFE en cybersécurité.</p>
+    <p>Élève ingénieur en <span class="nowrap">5ᵉ année</span> à l'EMSI Rabat, je combine sécurité applicative, automatisation Python et expérience cloud. Du développement d'un framework de détection XSS à la conception d'un WAF hybride, je transforme l'analyse des vulnérabilités en outils concrets de détection et de protection. Je souhaite contribuer à la sécurisation de vos applications et infrastructures dans le cadre de mon PFE.</p>
+    <p class="availability">Stage PFE en cybersécurité · 6 mois · Disponible dès le 1er février 2027</p>
   </section>
 
   <section>
@@ -228,7 +230,7 @@
 
   <section>
     <h2>Compétences techniques et langues</h2>
-    <ul>
+    <ul class="skills">
       <li><span class="label">Sécurité applicative :</span> tests d'intrusion web, évaluation de vulnérabilités, OWASP, détection XSS (DAST)</li>
       <li><span class="label">Tests d'intrusion :</span> Burp Suite, OWASP ZAP, Metasploit, sqlmap, Nmap, Nikto, Gobuster/ffuf, Hydra, John/Hashcat</li>
       <li><span class="label">Outils et entraînement :</span> XSStrike, DalFox, Playwright · TryHackMe, PortSwigger Web Security Academy (en cours)</li>
