@@ -470,6 +470,8 @@ main { position: relative; z-index: 1; }
 .project-info { display: flex; flex-direction: column; gap: 18px; }
 .project-desc { font-size: 16.5px; line-height: 1.75; color: color-mix(in srgb, var(--fg) 80%, transparent); }
 .project-tech { font-size: 13px; letter-spacing: .04em; padding-top: 16px; border-top: 1px solid var(--line); color: var(--accent); }
+.project-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border: 1px solid var(--accent); border-radius: 999px; font-size: 13px; letter-spacing: .04em; text-decoration: none; color: var(--accent); transition: background .3s, color .3s; }
+.project-link:hover, .project-link:focus-visible { background: var(--accent); color: var(--bg); }
 .preview {
   position: fixed;
   left: 0;

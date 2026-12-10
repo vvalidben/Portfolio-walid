@@ -6,6 +6,9 @@
     { img: 'phishing-simulation-lab', en: ['Phishing Simulation Lab', 'Academic · Year 4', 'Cloned login page built for a phishing simulation exercise, in an educational security-awareness context.'], fr: ['Simulation de Phishing', 'Académique · Année 4', "Réplique d'une page de connexion utilisée pour un exercice de simulation de phishing, dans un cadre pédagogique de sensibilisation à la sécurité."], alt: 'Phishing awareness simulation login page screenshot' },
     { img: 'after-sales-management', en: ['After-Sales Service Management', 'PFA · Year 3', 'Design and development of an after-sales service management application.'], fr: ['Gestion du Service Après-Vente', 'PFA · Année 3', "Conception et développement d'une application de gestion du service après-vente."], tech: 'Python, Django', alt: 'After-Sales Service Management app screenshot' }
     ] },
+    { en: 'Client Projects', fr: 'Projets Clients', items: [
+    { img: 'ayour-market', en: ['Ayour Market — E-commerce Platform', 'client · live', 'A multilingual (French / Arabic RTL / English) e-commerce platform built for a real neighbourhood grocery store in Morocco and deployed on Vercel. Customers browse aisles, search and filter products, then check out for counter pickup or home delivery and pay cash on delivery; the PDF invoice is emailed to them once the order is confirmed. A full back office manages products and variants, stock, orders, coupons, reviews, analytics and store settings. Built with security in mind: role-based access (customer, staff, admin, super admin) enforced server-side at two layers, email verification and strong password rules, rate limiting and security headers, atomic stock reservation so two shoppers can never buy the last unit, transactional orders and idempotent payment webhooks. Payment, WhatsApp and maps providers sit behind swappable interfaces, and the app is covered by integration tests against a real PostgreSQL database, with weekly automated backups through GitHub Actions.'], fr: ['Ayour Market — Plateforme E-commerce', 'client · en ligne', "Une plateforme e-commerce multilingue (français / arabe RTL / anglais) développée pour une vraie épicerie de quartier au Maroc et déployée sur Vercel. Les clients parcourent les rayons, recherchent et filtrent les produits, puis commandent en retrait au comptoir ou en livraison à domicile avec paiement à la livraison ; la facture PDF leur est envoyée par e-mail dès la confirmation de la commande. Un back-office complet gère les produits et variantes, le stock, les commandes, les coupons, les avis, les statistiques et les paramètres de la boutique. Conçue avec la sécurité en tête : contrôle d'accès par rôles (client, staff, admin, super admin) appliqué côté serveur sur deux niveaux, vérification de l'e-mail et règles de mots de passe robustes, limitation de débit et en-têtes de sécurité, réservation atomique du stock pour que deux clients ne puissent jamais acheter la dernière unité, commandes transactionnelles et webhooks de paiement idempotents. Les fournisseurs de paiement, WhatsApp et cartes sont isolés derrière des interfaces interchangeables, et l'application est couverte par des tests d'intégration sur une vraie base PostgreSQL, avec des sauvegardes automatiques hebdomadaires via GitHub Actions."], tech: 'Next.js, TypeScript, PostgreSQL, Prisma, Auth.js, Tailwind CSS, Supabase, Vitest', link: 'https://www.ayourmarket.com', alt: 'Ayour Market storefront homepage screenshot' }
+    ] },
     { en: 'Personal', fr: 'Personnel', items: [
     { img: 'waf-walkthrough', en: ['ML Web Application Firewall', 'personal', 'A reverse-proxy Web Application Firewall that inspects every request and blocks OWASP Top 10 attacks — SQL injection, XSS, command injection, path traversal, SSRF, Log4Shell and more. Its hybrid detection engine pairs high-precision regex signatures for known attacks with a Random Forest ML model (character n-gram TF-IDF) that catches the novel SQL injection the signatures miss, served with ONNX Runtime for fast scoring. Hardened with automatic IP banning, brute-force rate-limiting, a live security dashboard and a Grafana/Loki/Alloy SIEM pipeline for logging and alerting. The full stack is containerised with Docker Compose.'], fr: ['Pare-feu Applicatif ML (WAF)', 'personnel', "Un pare-feu applicatif (WAF) en reverse proxy qui inspecte chaque requête et bloque les attaques de l'OWASP Top 10 — injection SQL, XSS, injection de commandes, path traversal, SSRF, Log4Shell, etc. Son moteur de détection hybride associe des signatures regex haute précision pour les attaques connues à un modèle de machine learning Random Forest (TF-IDF n-grammes de caractères) qui capture l'injection SQL inédite échappant aux signatures, servi via ONNX Runtime pour un scoring rapide. Durci avec bans IP automatiques, limitation anti-brute-force, un tableau de bord de sécurité en temps réel et un pipeline SIEM Grafana/Loki/Alloy pour la journalisation et les alertes. L'ensemble de la stack est conteneurisé avec Docker Compose."], tech: 'Python, FastAPI, scikit-learn, ONNX Runtime, OpenResty (NGINX/Lua), Docker Compose, Grafana, Loki, Git/GitHub', alt: 'WAF security dashboard screenshot' },
     { img: 'solo-leveling-system', en: ['Solo Leveling System', 'personal', 'A real-life RPG "System" inspired by Solo Leveling: daily quests, XP, levels, stats and ranks for habits, learning, fitness and faith, with adaptive challenge recommendations, friends and leaderboards.'], fr: ['Solo Leveling System', 'personnel', "Un « System » RPG de la vie réelle inspiré de Solo Leveling : quêtes quotidiennes, XP, niveaux, statistiques et rangs pour les habitudes, l'apprentissage, le sport et la foi, avec recommandations de défis adaptatives, amis et classements."], tech: 'Next.js, TypeScript, Tailwind CSS, Supabase (PostgreSQL), Vercel', alt: 'Solo Leveling System status dashboard screenshot' },
@@ -83,14 +86,14 @@
 
   const T = {
     en: {
-      close: 'Close', tech: 'Tech:', send: 'Send Message', sending: 'Sending…',
+      close: 'Close', tech: 'Tech:', visit: 'Visit', send: 'Send Message', sending: 'Sending…',
       sent: "Message sent — thank you! I'll get back to you soon.",
       error: 'Something went wrong sending your message — please email benhachimiwalid2@gmail.com directly.',
       roles: ['Cybersecurity Engineering Student', 'Cybersecurity & Network Infrastructure', 'Penetration Testing'],
       lead: "Fifth-year engineering student at EMSI Rabat, specializing in cybersecurity and network infrastructure — focused on penetration testing, vulnerability assessment and securing systems and networks."
     },
     fr: {
-      close: 'Fermer', tech: 'Technologies :', send: 'Envoyer le Message', sending: 'Envoi…',
+      close: 'Fermer', tech: 'Technologies :', visit: 'Voir', send: 'Envoyer le Message', sending: 'Envoi…',
       sent: 'Message envoyé — merci ! Je vous répondrai bientôt.',
       error: "Une erreur s'est produite — écrivez-moi directement à benhachimiwalid2@gmail.com.",
       roles: ['Élève ingénieur en cybersécurité', 'Cybersécurité & infrastructures réseaux', "Tests d'intrusion"],
@@ -169,9 +172,10 @@
       h('span', { class: 'project-meta' }, tag, h('span', { class: 'project-plus', 'aria-hidden': 'true', text: '+' })));
     const desc = h('p', { class: 'project-desc' });
     const tech = p.tech ? h('p', { class: 'project-tech' }) : null;
+    const link = p.link ? h('a', { class: 'project-link', href: p.link, target: '_blank', rel: 'noopener noreferrer', 'data-cursor': '' }) : null;
     const panel = h('div', { class: 'project-panel', id: 'panel-' + num, hidden: '' },
       h('figure', { class: 'project-shot' }, h('img', { src, alt: p.alt, loading: 'lazy' })),
-      h('div', { class: 'project-info' }, desc, tech));
+      h('div', { class: 'project-info' }, desc, tech, link));
     const el = h('div', { class: 'project', 'data-reveal': '' }, btn, panel);
     btn.addEventListener('click', () => toggleProject(i));
     btn.addEventListener('mouseenter', () => {
@@ -180,7 +184,7 @@
       preview.classList.add('is-visible');
     });
     projectList.append(el);
-    return { el, btn, panel, title, tag, desc, tech, p };
+    return { el, btn, panel, title, tag, desc, tech, link, p };
   });
   $('#projectCount').textContent = '(' + PROJECTS.length + ')';
   function hidePreview() { preview.classList.remove('is-visible'); }
@@ -326,10 +330,11 @@
     $('#langBtn').textContent = lang === 'fr' ? 'EN' : 'FR';
     $('#certClose').setAttribute('aria-label', t.close);
     $('#submitLabel').textContent = t.send;
-    projectEls.forEach(({ title, tag, desc, tech, p }) => {
+    projectEls.forEach(({ title, tag, desc, tech, link, p }) => {
       const [ti, ta, de] = p[lang];
       title.textContent = ti; tag.textContent = ta; desc.textContent = de;
       if (tech) tech.textContent = t.tech + ' ' + p.tech;
+      if (link) link.textContent = t.visit + ' ' + p.link.replace(/^https?:\/\/(www\.)?/, '') + ' ↗';
     });
     groupTitles.forEach(({ name, g }) => { name.textContent = g[lang]; });
     projectGroupTitles.forEach(({ name, g }) => { name.textContent = g[lang]; });
